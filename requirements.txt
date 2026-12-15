@@ -1,0 +1,6 @@
+
+streamlit>=1.56.0
+pandas
+plotly>=6.0.0
+numpy
+openpyxl
